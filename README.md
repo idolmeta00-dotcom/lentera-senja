@@ -6,7 +6,7 @@
 
 No enemies, no timer, no way to fail. A calm 3–5 minute flight.
 
-**▶ Play:** https://idolmeta99-max.github.io/lentera-senja/
+**▶ Play:** https://idolmeta00-max.github.io/lentera-senja/
 
 Entry for the **Meshy Z-Axis Awards 2026**, Gaming track.
 
@@ -69,7 +69,7 @@ To run it locally, just open `index.html` in a browser (an internet connection i
 
 **Lentera Senja** adalah game 3D santai di browser. Terbangkan balon udara pastel di atas lautan awan saat senja dan kumpulkan 20 lentera kertas yang mengambang. Setiap lentera yang kamu sentuh naik ke langit dan menjadi bintang, sampai langit senja berubah menjadi malam penuh bintang.
 
-Tanpa musuh, tanpa batas waktu, dan tidak bisa kalah. Mainkan di: https://idolmeta99-max.github.io/lentera-senja/
+Tanpa musuh, tanpa batas waktu, dan tidak bisa kalah. Mainkan di: https://idolmeta00-max.github.io/lentera-senja/
 
 **Kontrol:** W A S D atau panah untuk terbang, Spasi untuk naik, Shift untuk turun. Di layar sentuh, geser di sisi kiri layar dan pakai tombol ▲ ▼.
 
